@@ -144,14 +144,14 @@ router.get('/sitemap.xml', (req, res) => {
         // Pages with embedded video content
         const videoPages = {
             '/services/banking': {
-                title: 'UK Business Bank Account for Non-Residents Guide',
+                title: 'UK Business Bank Account Setup for Non-Residents | Video Guide',
                 description: 'Step-by-step walkthrough on setting up your UK business bank account remotely as a non-resident director.',
                 contentLoc: 'https://www.youtube.com/watch?v=ogC25JcpSwY',
                 thumbnailLoc: 'https://img.youtube.com/vi/ogC25JcpSwY/maxresdefault.jpg',
                 playerLoc: 'https://www.youtube.com/embed/ogC25JcpSwY'
             },
             '/blog/business-banking-uk-ltd-non-residents': {
-                title: 'UK Business Bank Account for Non-Residents Guide',
+                title: 'Opening a UK Business Bank Account as a Non-Resident | Complete Guide',
                 description: 'Complete guide to opening a UK business bank account as a non-resident. Covers Wise, Revolut, Mercury and more.',
                 contentLoc: 'https://www.youtube.com/watch?v=ogC25JcpSwY',
                 thumbnailLoc: 'https://img.youtube.com/vi/ogC25JcpSwY/maxresdefault.jpg',
