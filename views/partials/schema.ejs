@@ -93,10 +93,11 @@
       }
     }
     <% if (typeof article !== 'undefined' && article) { %>
-    ,{
-      "@type": "BlogPosting",
-      "headline": "<%= article.title %>",
-      "url": "<%= siteUrl %><%= currentPath %>",
+        ,{
+          "@type": "BlogPosting",
+          "@id": "<%= siteUrl %><%= currentPath %>#blogposting",
+          "headline": "<%= article.title %>",
+          "url": "<%= siteUrl %><%= currentPath %>",
       "description": "<%= article.metaDescription || article.excerpt %>",
       <% if (article.image) { %>
       "image": "<%= siteUrl %><%= article.image %>",
@@ -498,41 +499,38 @@
     }
     <% } %>
     <% if (currentPath === '/blog/vat-registration-threshold-uk-2026') { %>
-    ,{
-      "@type": "Service",
-      "name": "UK VAT Registration Service 2026",
-      "description": "UK VAT registration guidance and support for businesses approaching the 2026 registration threshold.",
-      "image": "<%= siteUrl %>/images/hero-pricing.jpg",
-      "url": "<%= siteUrl %><%= currentPath %>",
-      "brand": {
-        "@type": "Brand",
-        "name": "<%= siteName %>"
-      },
-      "areaServed": "GB",
-      "offers": {
-        "@type": "Offer",
-        "price": "119.99",
-        "priceCurrency": "GBP",
-        "availability": "https://schema.org/InStock",
-        "priceValidUntil": "2026-12-31",
-        "url": "<%= siteUrl %><%= currentPath %>",
-        "seller": {
-          "@type": "Organization",
-          "@id": "<%= siteUrl %>/#organization"
+        ,{
+          "@type": "Service",
+          "name": "UK VAT Registration Service 2026",
+          "description": "UK VAT registration guidance and support for businesses approaching the 2026 registration threshold.",
+          "image": "<%= siteUrl %>/images/hero-pricing.jpg",
+          "brand": {
+            "@type": "Brand",
+            "name": "<%= siteName %>"
+          },
+          "areaServed": "GB",
+          "offers": {
+            "@type": "Offer",
+            "price": "119.99",
+            "priceCurrency": "GBP",
+            "availability": "https://schema.org/InStock",
+            "priceValidUntil": "2026-12-31",
+            "seller": {
+              "@type": "Organization",
+              "@id": "<%= siteUrl %>/#organization"
+            }
+          }
         }
-      }
-    }
-    ,{
-      "@type": "Service",
-      "name": "Form UK Ltd company from Pakistan for E-commerce",
-      "description": "Success stories and formation service helping Pakistani founders form a UK Ltd company for e-commerce, Amazon FBA and international payments.",
-      "url": "<%= siteUrl %><%= currentPath %>",
-      "provider": {
-        "@type": "Organization",
-        "@id": "<%= siteUrl %>/#organization"
-      },
-      "areaServed": "PK"
-    }
+        ,{
+          "@type": "Service",
+          "name": "Form UK Ltd company from Pakistan for E-commerce",
+          "description": "Success stories and formation service helping Pakistani founders form a UK Ltd company for e-commerce, Amazon FBA and international payments.",
+          "provider": {
+            "@type": "Organization",
+            "@id": "<%= siteUrl %>/#organization"
+          },
+          "areaServed": "PK"
+        }
     ,{
       "@type": "FAQPage",
       "mainEntity": [
