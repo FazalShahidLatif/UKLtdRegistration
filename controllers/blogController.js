@@ -66,7 +66,10 @@ exports.show = (req, res) => {
         const article = getPublishedArticleBySlug(slug);
 
         if (!article) {
-            return res.status(404).render('pages/404', { title: 'Article Not Found' });
+            return res.status(404).render('pages/404', {
+                title: 'Article Not Found',
+                metaDescription: 'The article you are looking for could not be found.',
+            });
         }
 
         // Define Pillar Mapping for Breadcrumbs
