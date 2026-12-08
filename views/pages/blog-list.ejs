@@ -70,8 +70,9 @@
                                 <a href="/blog/<%= article.slug %>"><%= article.title %></a>
                             </h2>
                             
+                            <% const _excerpt = (article.excerpt || article.description || ''); const _words = _excerpt.split(' '); const _shortExcerpt = _words.length > 28 ? _words.slice(0, 28).join(' ') + '...' : _excerpt; %>
                             <p class="text-gray-500 text-sm leading-relaxed mb-8 flex-1 line-clamp-3">
-                                <%= article.excerpt || article.description %>
+                                <%= _shortExcerpt %>
                             </p>
 
                             <div class="mt-auto">
