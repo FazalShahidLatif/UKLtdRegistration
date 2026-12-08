@@ -48,7 +48,7 @@ Ready to start? Use our step-by-step registration walkthrough: [/register-a-limi
 
 ---
 
-### Quick Navigation Links
+## Quick Navigation Links
 - [Why Form a UK Company?](#why-choose-a-uk-firm)
 - [UK Ltd vs US LLC for Americans](#the-uk-ltd-vs-us-llc-choice)
 - [Interactive Setup Checklist](#interactive-us-founders-checklist)
