@@ -168,7 +168,11 @@
     "to": "/blog/sea-founders-uk-playbook-2026"
   },
   {
-    "from": "/blog/why-sea-founders-use-uk-ltd-global-2026",
-    "to": "/blog/sea-founders-uk-playbook-2026"
-  }
-]
+      "from": "/blog/why-sea-founders-use-uk-ltd-global-2026",
+      "to": "/blog/sea-founders-uk-playbook-2026"
+    },
+    {
+      "from": "/blog/airwallex-business-account",
+      "to": "/blog/airwallex-business-account-uk-ltd-guide-2026"
+    }
+  ]
