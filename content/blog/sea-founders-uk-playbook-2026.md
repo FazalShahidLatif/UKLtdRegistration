@@ -3,7 +3,7 @@
 
 # The 2026 Southeast Asia Founder’s Playbook for Using a UK Company
 
-![Digital Bridge connecting Southeast Asia to London](/images/sea_founders_bridge.png)
+![Digital Bridge connecting Southeast Asia to London](/images/sea_founders_bridge.webp)
 
 For entrepreneurs in Singapore, Malaysia, Vietnam, and Indonesia, the local market is often just the beginning. To truly scale—especially in SaaS, E-commerce, and Digital Agencies—access to the US and European markets is essential. However, local banking hurdles, payment gateway restrictions (like limited Stripe or PayPal support in some regions), and cross-border tax complexities often act as a ceiling.
 
