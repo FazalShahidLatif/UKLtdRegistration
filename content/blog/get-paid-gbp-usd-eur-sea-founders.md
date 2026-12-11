@@ -16,7 +16,10 @@ featured: false
 readTime: 8
 wordCount: 1050
 atAGlance:
-  flow: "Client $ightarrow$ Stripe UK $ightarrow$ Wise Business $ightarrow$ Local Bank"
+  flow: "Client $
+ightarrow$ Stripe UK $
+ightarrow$ Wise Business $
+ightarrow$ Local Bank"
   keyBenefit: "Avoid 3-5% FX losses on every transaction."
   tools: "UK Ltd, Stripe, Wise."
 ---
@@ -44,7 +47,9 @@ Now, when a client in New York wants to pay in USD, they send it to your US acco
 
 ### Step 3: The Collection Front-End (Stripe UK)
 To accept credit cards or automated subscriptions, link your Wise details to **Stripe UK**.
-- **The Flow:** Client pays $ightarrow$ Stripe collects $ightarrow$ Stripe deposits into Wise.
+- **The Flow:** Client pays $
+ightarrow$ Stripe collects $
+ightarrow$ Stripe deposits into Wise.
 - **The Advantage:** Because Stripe and Wise are both operating in the same currency (e.g., USD), there is zero conversion loss during the transfer.
 
 ### Step 4: The Strategic Exit (Local Bank)
@@ -74,3 +79,52 @@ Stop letting banks take 3-5% of your hard-earned revenue. Our **International Fo
 
 ### Foundational Insight
 Getting paid globally isn't about the bank you use; it's about the **architecture of your flow**. By separating collection from conversion, you take total control of your margins.
+
+## A Real Example: $10,000 Monthly Revenue
+
+Imagine a SEA founder sells $10,000 per month to US clients. A traditional local bank may convert each payment at a marked-up rate and charge transfer fees. A UK Ltd with Stripe and Wise can collect in USD, hold the balance, and convert only when needed.
+
+| Item | Traditional Local Flow | UK Ltd + Stripe/Wise |
+| :--- | :--- | :--- |
+| Collection | Local bank wire/conversion | Stripe checkout in USD |
+| FX/conversion | Bank rate plus fee | Convert when beneficial |
+| Transfer | Local-to-international fee | Wise transfer fee |
+| Example leakage | 3–5% | Often lower, depending on fees |
+
+The exact saving depends on the amount, currency, provider, and timing. Run the numbers for your own volume before you change your banking setup. The goal is not to eliminate every fee; it is to stop paying for convenience you do not need.
+
+## How to Set Up the Flow in a Weekend
+
+1. **Confirm the UK company is active** and you have the certificate of incorporation, registered office, and director details.
+2. **Open a Wise Business account** and complete KYC. Add the company details and any required source-of-funds documents.
+3. **Create a Stripe account** with the UK company details. Connect the Wise GBP/USD account or the bank account Stripe supports. Test a small payment and a refund.
+4. **Set up invoicing/checkout** with clear currency, tax, and payout settings. Use a consistent description and receipt.
+5. **Test the full loop:** client pays, Stripe collects, Wise receives, you convert or spend, and the local bank receives the final amount. Keep records of each step.
+6. **Review fees and limits** after the first month. Adjust the flow if a provider's fees or payout schedule do not match your cash flow.
+
+## Common Mistakes
+
+- **Using the wrong Stripe country/entity.** Stripe availability and payout options depend on the account country and entity. Use the correct UK company details.
+- **Opening the Wise account before the company is ready.** Complete company verification and keep the certificate and address details consistent.
+- **Ignoring currency and KYC.** Decide which currencies you need, where you will hold balances, and what documents the provider may request.
+- **Assuming no fees.** Stripe, Wise, and local banks all have fees; compare the total cost, not just the headline rate.
+- **Not testing refunds and payouts.** A failed payout or refund can create a cash-flow gap. Test small amounts and understand the schedule.
+- **Mixing personal and business funds.** Keep business accounts and records separate; it simplifies tax, accounting, and compliance.
+
+## Frequently Asked Questions
+
+**Can I receive USD in a Wise account and spend it in GBP?** Yes, if the account supports those currencies and the debit card/conversion options fit your needs. Check current fees and limits.
+
+**Do I need a UK bank account, or is Wise enough?** Wise can provide account details and multi-currency holding for many businesses, but some payments, payroll, or bank-specific requirements may need a traditional UK account. Check your needs and the provider.
+
+**How fast are payouts?** Payout timing depends on the provider, payment method, and verification. Test with a small amount before relying on a large payment.
+
+**Can I use this flow if I am not in the UK?** Yes, a non-resident director can form and manage a UK company, but the bank/payment providers must accept the entity and your details. Verify eligibility before you build the flow.
+
+**What records should I keep?** Invoices, payment confirmations, exchange rates, transfer receipts, bank statements, and expense records. Keep them for the required period and reconcile them monthly.
+
+## Related Guides
+
+- **[Stripe, Wise, and Mercury Setup for SEA Founders](/blog/stripe-wise-mercury-setup-sea-founders)** — the three-layer payment architecture.
+- **[Best UK Business Banking for Non-Residents](/knowledge-hub/non-resident-banking)** — provider comparison and documents.
+- **[UK Ltd Company Annual Running Costs 2026](/blog/uk-ltd-company-annual-costs-2026)** — budget for banking, accounting, and compliance.

@@ -16,7 +16,9 @@ featured: false
 readTime: 10
 wordCount: 1150
 atAGlance:
-  architecture: "Stripe (Frontend) $ightarrow$ Wise (Mid-layer) $ightarrow$ Mercury (Treasury)"
+  architecture: "Stripe (Frontend) $
+ightarrow$ Wise (Mid-layer) $
+ightarrow$ Mercury (Treasury)"
   primaryGoal: "Automate global collections while minimizing FX leakage."
   keyAdvantage: "Redundant banking layers for maximum security and scale."
 ---
@@ -75,3 +77,62 @@ Don't let a bad banking setup hold your startup back. Our **International Format
 
 ### Foundational Insight
 Financial architecture is a competitive advantage. The founders who win are the ones who minimize friction for their customers and minimize leakage for their business.
+
+## Which Layer Do You Need First?
+
+Start with collection and movement, then add treasury. In most cases:
+
+1. **Stripe (collection):** use it when you need online checkout, subscriptions, invoicing, or a familiar payment page. Stripe handles the customer-facing payment and connects to your bank/PSP account.
+2. **Wise Business (movement):** use it to receive and hold multi-currency funds, convert when useful, and transfer to your local bank. It is often the bridge between Stripe and your local account.
+3. **Mercury (treasury):** consider Mercury when you need a more startup-oriented treasury account, team controls, virtual cards, or a institutional-looking vault. It may require revenue, history, or eligibility checks.
+
+You do not need all three at once. Start with the collection and movement layers, test the flow, and add Mercury when the volume or team needs justify it. A simple, reliable flow is better than a complex stack that no one can operate.
+
+## Fees at a Glance
+
+| Cost Area | What to Check |
+| :--- | :--- |
+| Stripe | Transaction fee, currency conversion, payout/transfer fees, refund/chargeback fees |
+| Wise | Conversion margin, transfer fees, receiving fees, card fees, limits |
+| Mercury | Monthly/account fees, transfer fees, card fees, minimums/eligibility |
+| Local bank | Receiving fees, FX conversion, wire fees, account maintenance |
+
+Fees change and depend on volume, currency, and geography. Compare the total cost for a representative month, not just the headline rate. Include the cost of failed payments, refunds, and manual work.
+
+## When to Upgrade to Mercury
+
+Consider Mercury when you need:
+
+- More team controls, permissions, and multi-user access.
+- Virtual cards and expense management for a growing team.
+- A treasury account for reserves, investors, or larger balances.
+- A more institutional banking profile for vendors, partners, or investors.
+
+Do not upgrade just for the logo. Check the fees, minimums, eligibility, and the actual features you will use. A Mercury account can add value, but it also adds another KYC process and another set of rules.
+
+## Common Mistakes
+
+- **Linking accounts inconsistently.** Use the correct company/account details and verify the connection before moving real funds.
+- **Skipping KYC or source-of-funds checks.** Complete the provider's verification early; delays can stall payouts.
+- **Assuming zero fees.** Stripe, Wise, and Mercury all have fees; model the total cost.
+- **Holding too much in one currency.** Multi-currency balances can help, but convert deliberately and understand the rates.
+- **Ignoring limits and payout schedules.** A large payment may fail or be delayed if limits or verification are not ready.
+- **Not documenting the flow.** Keep records of how funds move, who approves, and how reconciliations work.
+
+## Frequently Asked Questions
+
+**Do I need Mercury from day one?** No. Start with Stripe and Wise if they meet your needs. Add Mercury when the treasury/team features justify it.
+
+**Can Stripe connect directly to Wise?** Often yes, depending on the account/region and Stripe's supported payout methods. Check the current integration and test a small payment.
+
+**What if a provider rejects my UK company?** Respond to the request with the missing documents, correct details, or a different provider. Eligibility depends on the entity, country, business model, and compliance checks.
+
+**Which layer is most important?** Collection is usually first, because you need to get paid. Movement and treasury follow, based on how much you need to hold, convert, and control.
+
+**How do I keep the flow auditable?** Use consistent names, transaction references, reconciliations, and records. A simple spreadsheet or accounting entry for each payment helps.
+
+## Related Guides
+
+- **[Getting Paid in GBP, USD and EUR from Southeast Asia](/blog/get-paid-gbp-usd-eur-sea-founders)** — the full payment workflow.
+- **[Best UK Business Banking for Non-Residents](/knowledge-hub/non-resident-banking)** — provider comparison and documents.
+- **[UK Ltd Company Annual Running Costs 2026](/blog/uk-ltd-company-annual-costs-2026)** — budget for payment and banking costs.

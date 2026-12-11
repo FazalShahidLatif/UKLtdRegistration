@@ -49,3 +49,43 @@ Before you can open a business bank account, you need a UK LTD. Formation is the
 - **[UK Tax Compliance for Irish Founders](/blog/uk-tax-compliance-non-resident-ireland)**
 - **[Start Your UK LTD Formation](/pricing)**
 
+## Step-by-Step Compliance Calendar
+
+Use a single calendar for every obligation. A practical sequence is:
+
+1. **Before formation:** confirm the company name, registered office, directors, shareholders, PSC information, and SIC code. Complete identity verification for directors and PSCs.
+2. **After formation:** register for corporation tax with HMRC within the required window (generally three months of starting to do business). Open a business bank account and set up bookkeeping.
+3. **Quarterly/monthly:** process payroll and PAYE if you employ anyone, file VAT if registered, and reconcile the bank account.
+4. **Annually:** file the confirmation statement with Companies House, file annual accounts where required, and file the CT600 return with HMRC.
+5. **When things change:** update the company record, PSC register, bank details, and tax registrations. Do not wait for the next annual filing.
+
+## Record-Keeping and Evidence
+
+Keep complete records for at least six years. Useful files include the certificate of incorporation, company agreement, register of directors, PSC register, share capital records, confirmation statement filings, CT600 returns, VAT returns, payroll summaries, bank statements, invoices, and contracts. Digital records are fine if they are complete, readable, and backed up. If you use an accountant, give them a consistent folder structure and a monthly reconciliation.
+
+## Common Mistakes
+
+- **Assuming the Double Taxation Agreement removes all tax.** The DTA prevents double taxation in many cases, but it does not eliminate reporting, withholding, or local filing duties. Get advice on dividends, salary, and permanent establishment.
+- **Missing the three-month corporation tax registration window.** Register early; late registration can lead to penalties and back payments.
+- **Treating dividends and salary as the same.** Dividends are paid from after-tax profits and have their own rules; salary is a payroll expense and triggers PAYE, tax, and pension duties. Choose the right mix with advice.
+- **Leaving identity verification incomplete.** Directors and PSCs must be verified; incomplete records can delay filings and banking.
+- **Filing the confirmation statement as if it were accounts.** They are different filings. The confirmation statement confirms company details; accounts report financial performance.
+- **Not updating the company when ownership changes.** A share transfer or new PSC may require a separate update, not just the annual confirmation.
+
+## Frequently Asked Questions
+
+**Do I need an Irish or UK bank account?** A UK business bank account is usually needed for UK payments and Stripe. Some providers accept a non-resident director; others require a UK presence. Check the provider's requirements.
+
+**Can I pay myself a dividend and a salary?** Yes, subject to tax and company law. Dividends come from after-tax profits; salary is a payroll cost. The optimal mix depends on your personal tax position and the company's profits. Get advice.
+
+**What happens if I miss a filing?** Penalties and interest can apply. File as soon as possible, respond to HMRC/Companies House communications, and keep a record of the reason. Repeated delays can lead to enforcement.
+
+**Do I need a UK address if I live in Ireland?** Yes, a UK registered office that can receive correspondence. It does not have to be your home; a registered office or virtual office service can work if it meets the rules.
+
+**Is the confirmation statement due every year?** Yes, at least once every 12 months. It is separate from annual accounts. File it even if nothing has changed.
+
+## Related Guides
+
+- **[UK Corporation Tax for Foreign Directors](/knowledge-hub/corporation-tax-guide)** — rates, CT600, and reliefs.
+- **[When and How to Register for UK VAT](/knowledge-hub/vat-guide)** — thresholds, returns, and penalties.
+- **[How to File Your Confirmation Statement](/knowledge-hub/confirmation-statement)** — what to check and when it is due.
