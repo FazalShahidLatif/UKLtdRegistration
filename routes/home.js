@@ -6,11 +6,17 @@
 const express = require('express');
 const router = express.Router();
 const reviews = require('../utils/reviews');
+const { getPublishedArticles } = require('../utils/blog-data');
 
 router.get('/', (req, res) => {
     // Load review data for the dynamic review system
     const publishedReviews = reviews.getPublishedReviews(3);
     const ratingLabel = reviews.getRatingLabel();
+
+    // Latest four guides, newest first, so new posts get a direct homepage link.
+    const latestArticles = [...getPublishedArticles()]
+        .sort((a, b) => new Date(b.publishedDate || b.updatedDate || 0) - new Date(a.publishedDate || a.updatedDate || 0))
+        .slice(0, 4);
 
     res.render('pages/home', {
         title: 'Form UK LTD Company in 24 Hours — Same-Day from £119.99 (2026)',
@@ -65,6 +71,7 @@ router.get('/', (req, res) => {
         // Review system variables
         publishedReviews: publishedReviews,
         ratingLabel: ratingLabel,
+        latestArticles,
         // Ad system variables
         currentPath: req.path
     });
