@@ -30,7 +30,7 @@
                         <%= article.category %>
                     </span>
                     <span class="text-gray-500 text-[10px] font-black uppercase tracking-widest">
-                        <%= displayDate(article.publishedAt || article.date) %>
+                        <%= displayDate(article.publishedDate || article.updatedDate || article.publishedAt || article.publishAt || article.date) %>
                     </span>
                 </div>
 
