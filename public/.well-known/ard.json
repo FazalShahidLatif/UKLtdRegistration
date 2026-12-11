@@ -1,10 +1,10 @@
 {
-  "$schema": "https://ukltdregistration.com/.well-known/ard.schema.json",
+  "$schema": "https://raw.githubusercontent.com/ards-project/ard-spec/main/spec/schemas/ard-entry.schema.json",
   "name": "UK LTD Registration",
   "description": "Online UK private limited company formation service. Same-day Companies House filing, registered office and director service addresses, and post-formation compliance support.",
   "url": "https://ukltdregistration.com",
   "version": "1.0.0",
-  "lastModified": "2026-10-20",
+  "lastModified": "2026-12-11",
   "owner": {
     "name": "UK LTD Registration",
     "email": "support@ukltdregistration.com",
@@ -39,15 +39,51 @@
     }
   ],
   "resources": [
-    { "path": "/", "type": "webpage", "description": "Homepage" },
-    { "path": "/pricing", "type": "webpage", "description": "Formation packages and prices" },
-    { "path": "/register-a-limited-company-uk", "type": "webpage", "description": "UK limited company formation guide" },
-    { "path": "/company-name-check", "type": "tool", "description": "Company name availability checker" },
-    { "path": "/strategic-research-hub", "type": "tool", "description": "SIC code finder and research hub" },
-    { "path": "/blog", "type": "collection", "description": "120 articles on UK company formation and compliance" },
-    { "path": "/sitemap.xml", "type": "index", "description": "XML sitemap (160 URLs)" },
-    { "path": "/llms.txt", "type": "index", "description": "LLM-readable site summary" },
-    { "path": "/robots.txt", "type": "index", "description": "Crawler directives" }
+    {
+      "path": "/",
+      "type": "webpage",
+      "description": "Homepage"
+    },
+    {
+      "path": "/pricing",
+      "type": "webpage",
+      "description": "Formation packages and prices"
+    },
+    {
+      "path": "/register-a-limited-company-uk",
+      "type": "webpage",
+      "description": "UK limited company formation guide"
+    },
+    {
+      "path": "/company-name-check",
+      "type": "tool",
+      "description": "Company name availability checker"
+    },
+    {
+      "path": "/strategic-research-hub",
+      "type": "tool",
+      "description": "SIC code finder and research hub"
+    },
+    {
+      "path": "/blog",
+      "type": "collection",
+      "description": "120 articles on UK company formation and compliance"
+    },
+    {
+      "path": "/sitemap.xml",
+      "type": "index",
+      "description": "XML sitemap (160 URLs)"
+    },
+    {
+      "path": "/llms.txt",
+      "type": "index",
+      "description": "LLM-readable site summary"
+    },
+    {
+      "path": "/robots.txt",
+      "type": "index",
+      "description": "Crawler directives"
+    }
   ],
   "actions": [
     {
@@ -83,5 +119,168 @@
     "affiliateDisclosure": true,
     "reviewPolicy": "Reviews are published only from genuine customer submissions and are never displayed without a matching completed order.",
     "claims": "Formation filings are submitted through an authorised Corporate Service Provider (ACSP). The site does not claim to be Companies House, HMRC, or the ICO."
-  }
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:ukltdregistration.com:homepage",
+      "displayName": "UK LTD Registration Homepage",
+      "type": "text/html",
+      "url": "https://ukltdregistration.com/",
+      "description": "Homepage for UK limited company formation: packages, pricing, process and international founder support.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "How do I form a UK limited company?",
+        "What does UK company formation cost?",
+        "Can I form a UK company from outside the UK?"
+      ],
+      "tags": [
+        "uk-company-formation",
+        "uk-ltd",
+        "formation"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:pricing",
+      "displayName": "UK LTD Formation Packages and Pricing",
+      "type": "text/html",
+      "url": "https://ukltdregistration.com/pricing",
+      "description": "Formation packages and prices: Starter, Standard Plus and Enterprise Elite.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "How much does a UK company formation cost?",
+        "Which UK formation package should I choose?",
+        "What is included in the Standard Plus package?"
+      ],
+      "tags": [
+        "pricing",
+        "uk-company-formation",
+        "packages"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:formation-guide",
+      "displayName": "Register a UK Limited Company Guide",
+      "type": "text/html",
+      "url": "https://ukltdregistration.com/register-a-limited-company-uk",
+      "description": "Step-by-step guide to registering a UK private limited company online.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "How do I register a UK limited company online?",
+        "What do I need to register a UK company?",
+        "How long does UK company registration take?"
+      ],
+      "tags": [
+        "uk-company-formation",
+        "registration",
+        "guide"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:company-name-check",
+      "displayName": "Company Name Availability Checker",
+      "type": "text/html",
+      "url": "https://ukltdregistration.com/company-name-check",
+      "description": "Free tool to check whether a UK company name is available and not too similar to an existing name.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "Is my company name available in the UK?",
+        "How do I check a UK company name?",
+        "What names are too similar to register in the UK?"
+      ],
+      "tags": [
+        "company-name-check",
+        "uk-company-name",
+        "tool"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:knowledge-hub",
+      "displayName": "UK Company Formation Knowledge Hub",
+      "type": "text/html",
+      "url": "https://ukltdregistration.com/knowledge-hub",
+      "description": "Guides on UK company formation, compliance, banking, VAT, SIC codes and international founders.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "What guides are available for UK company formation?",
+        "How do non-UK founders set up a UK company?",
+        "What UK company compliance topics are covered?"
+      ],
+      "tags": [
+        "knowledge-hub",
+        "uk-company-formation",
+        "guides"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:blog",
+      "displayName": "UK LTD Registration Blog",
+      "type": "text/html",
+      "url": "https://ukltdregistration.com/blog",
+      "description": "Latest guides and insights on UK company formation, compliance, banking and international trade.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "What is the latest UK company formation guidance?",
+        "Which UK company formation guides should I read?",
+        "How do international founders use the UK LTD blog?"
+      ],
+      "tags": [
+        "blog",
+        "uk-company-formation",
+        "guides"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:sitemap",
+      "displayName": "UK LTD Registration Sitemap",
+      "type": "application/xml",
+      "url": "https://ukltdregistration.com/sitemap.xml",
+      "description": "XML sitemap listing the site's public pages.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "What pages are listed in the UK LTD Registration sitemap?",
+        "Where can I find the site map?"
+      ],
+      "tags": [
+        "sitemap",
+        "seo",
+        "index"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:llms",
+      "displayName": "UK LTD Registration llms.txt",
+      "type": "text/plain",
+      "url": "https://ukltdregistration.com/llms.txt",
+      "description": "Markdown summary of the site, its packages, services and key pages for AI agents.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "What is UK LTD Registration?",
+        "What packages and services does it offer?",
+        "Where can I find the site's key pages?"
+      ],
+      "tags": [
+        "llms",
+        "ai-discovery",
+        "summary"
+      ]
+    },
+    {
+      "identifier": "urn:air:ukltdregistration.com:contact",
+      "displayName": "Contact UK LTD Registration",
+      "type": "text/html",
+      "url": "https://ukltdregistration.com/contact",
+      "description": "Contact page for formation enquiries and specialist support.",
+      "version": "1.0.0",
+      "representativeQueries": [
+        "How can I contact UK LTD Registration?",
+        "Who can I ask about UK company formation?",
+        "How do I request a formation quote?"
+      ],
+      "tags": [
+        "contact",
+        "uk-company-formation",
+        "support"
+      ]
+    }
+  ]
 }
