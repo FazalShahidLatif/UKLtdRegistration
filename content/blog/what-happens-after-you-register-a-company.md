@@ -143,7 +143,6 @@ Before you can open a business bank account, you need a UK LTD. Formation is the
 - ACSP-verified agents
 - Free London registered office for 3 months (Standard Plus + Enterprise Elite)
 - Wise banking setup assistance included
-- Trusted by 10,000+ founders in 188 countries
 
 ---
 
