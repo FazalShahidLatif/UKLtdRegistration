@@ -6,23 +6,11 @@ focusKeyword: best business bank accounts uk
 secondaryKeywords: [best uk business bank accounts non-residents, uk business bank account for non residents, wise vs revolut vs airwallex, open uk bank account from overseas, uk bank account for international founders]
 ---
 
-# UK Business Bank Accounts for Non-Residents 2026 — The Ultimate Comparison Guide
-
 ## Best Business Bank Accounts UK 2026 — At a Glance
-
-**Meta Description:** Compare the best UK business bank accounts for non-residents in 2026. Wise, Revolut Business, Tide, Airwallex, Payoneer, and Mercury — full comparison of fees, eligibility, approval speed, multi-currency support, and which is best for your UK LTD.
-
----
-
-# Best UK Business Bank Accounts for Non-Residents 2026 — The Ultimate Comparison Guide
 
 **Short answer:** For most non-resident UK LTD owners in 2026, **Wise Business** is the easiest account to open remotely, **Revolut Business** offers the best all-round features, and **Mercury** is the top choice for US-facing startups. The "best" account depends on your country, business model, and whether you need GBP-only or multi-currency accounts.
 
 ---
-
-## SIC Codes for Food & Agricultural Exporters
-
-For businesses exporting food, agricultural products, or spices to the EU, selecting the correct **SIC code** is critical. Our complete guide covers all relevant codes and how to choose the right one: [SIC Codes for Agricultural and Food Exports to EU](/blog/sic-codes-agricultural-food-exports-eu-guide).
 
 ## Quick Comparison Table — At a Glance
 
@@ -342,43 +330,11 @@ Here's a quick decision guide:
 Before you can open a business bank account, you need a UK LTD. Formation is the first step — and it's quick.
 
 **[Start Your UK LTD Formation — From £119.99](/pricing)**
+
 - Same-day Companies House filing
 - ACSP-verified agents
 - Free London registered office for 3 months (Standard Plus + Enterprise Elite)
 - Wise banking setup assistance included
-- Trusted by 10,000+ founders in 188 countries
-
----
-
-## Frequently Asked Questions
-
-### Can a non-resident open a UK business bank account?
-
-Yes — but it depends on the bank. Wise Business and Revolut Business allow remote onboarding from 170-200+ countries with biometric identity verification. Traditional UK banks (Barclays, HSBC, Lloyds, NatWest) typically require at least one UK-resident director and often a physical branch visit. Tide usually requires UK residency.
-
-### What's the easiest UK business bank account for non-residents?
-
-**Wise Business** is generally the easiest — open entirely online from 170+ countries with biometric ID verification, typically approved in 1-3 days. Revolut Business is a close second with similar remote onboarding.
-
-### Do I need a UK address to open a business bank account?
-
-For Wise and Revolut: no — you can use your home country address for identity verification and your UK LTD's registered office address for the business. For traditional banks and Tide: a UK address (and often UK residency) is usually required.
-
-### Is my money safe in Wise or Revolut?
-
-Wise and Revolut are fintechs, not traditional banks. Funds are held in safeguarded accounts (segregated from company funds) rather than FSCS-protected accounts. This means if the company fails, your funds should be protected, but they're not covered by the UK Financial Services Compensation Scheme (£85,000 protection). For most small business amounts, this is a reasonable trade-off for the accessibility and features.
-
-### Can I get a UK business bank account for forex trading?
-
-Forex trading businesses are considered high-risk by most banks and fintechs. Some platforms restrict or avoid forex-related businesses. Read our guide on [UK Bank Accounts for High-Risk Industries](/blog/uk-bank-accounts-high-risk-industries-gemstones-crypto-precious-metals-2026) for detailed guidance on which platforms may accept forex trading businesses.
-
-### What documents do I need to open a UK business bank account as a non-resident?
-
-Typically: proof of identity (passport), proof of address (utility bill or bank statement from your home country), company formation documents (Certificate of Incorporation, Articles of Association), and sometimes proof of business activity (website, contracts, invoices). Wise and Revolut do most verification through their apps via biometric ID + document upload.
-
-### Can I open both Wise and Revolut for the same UK LTD?
-
-Yes — many non-resident founders open both Wise Business and Revolut Business for the same UK LTD. This gives you redundancy, flexibility, and the different strengths of each platform. There's no restriction on having multiple business accounts for the same company.
 
 ---
 

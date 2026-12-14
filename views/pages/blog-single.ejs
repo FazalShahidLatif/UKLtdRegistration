@@ -38,13 +38,6 @@
                     <%= article.title %>
                 </h1>
 
-                <% if (typeof ratingLabel !== 'undefined' && ratingLabel) { %>
-                <div class="inline-flex items-center gap-2 rounded-full bg-amber-400/15 text-amber-100 border border-amber-300/30 px-4 py-2 text-sm font-bold mb-10">
-                    <span>★</span>
-                    <%= ratingLabel %>
-                </div>
-                <% } %>
-
                 <div class="flex items-center">
                     <div class="w-14 h-14 bg-gradient-to-br from-gray-700 to-gray-800 rounded-2xl flex items-center justify-center border border-gray-600 shadow-xl mr-5">
                         <span class="text-xl font-black text-blue-400">UK</span>
@@ -364,8 +357,8 @@
           "headline": "<%= article.metaTitle || article.title %>",
           "description": "<%= metaDescription %>",
           "image": "<%= (typeof articleImage !== 'undefined' && articleImage) ? (typeof siteUrl !== 'undefined' && siteUrl ? siteUrl : 'https://ukltdregistration.com') + articleImage : (typeof siteUrl !== 'undefined' && siteUrl ? siteUrl : 'https://ukltdregistration.com') + '/images/og-image.jpg' %>",
-          "datePublished": "<%= article.datePublished || article.createdAt || '2026-01-01' %>",
-          "dateModified": "<%= article.dateModified || article.updatedAt || '2026-01-01' %>",
+          "datePublished": "<%= article.publishedDate || article.datePublished || article.createdAt || '2026-01-01' %>",
+          "dateModified": "<%= article.updatedDate || article.dateModified || article.updatedAt || '2026-01-01' %>",
           "author": {
             "@type": "Organization",
             "name": "UK LTD Registration"

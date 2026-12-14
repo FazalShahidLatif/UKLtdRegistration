@@ -268,6 +268,34 @@
         "HMRC",
         "dissolution",
         "2026"
+      ],
+      "publishedDate": "2026-04-27",
+      "updatedDate": "2026-12-14",
+      "faq": [
+        {
+          "question": "What is the difference between strike-off and liquidation?",
+          "answer": "Strike-off (DS01) is for a solvent company with no significant assets or business activity. It is cheaper and usually takes about 2-3 months. Liquidation, such as a members' voluntary liquidation, is for companies with significant assets or complex affairs and requires a licensed insolvency practitioner; it usually takes 6-12 months or more."
+        },
+        {
+          "question": "Can I strike off a company with outstanding tax?",
+          "answer": "No. HMRC must be notified and any outstanding tax, National Insurance, or penalties should be settled first. The company must be solvent and up to date with its filings."
+        },
+        {
+          "question": "How long does a company strike-off take?",
+          "answer": "Usually about 2-3 months, including the gazettal period. A members' voluntary liquidation usually takes 6-12 months or more, depending on the company's affairs."
+        },
+        {
+          "question": "What does it cost to close a UK company?",
+          "answer": "A voluntary strike-off filing is £13 online. Professional fees vary. A members' voluntary liquidation requires an insolvency practitioner and is significantly more expensive."
+        },
+        {
+          "question": "What happens to employees when a UK company is closed?",
+          "answer": "If the company has employees, their employment must be ended legally, with the required notices and redundancy arrangements. Strike-off is not appropriate for a company with employees or assets in the trade."
+        },
+        {
+          "question": "Can I dissolve a UK company that has debts?",
+          "answer": "Not by strike-off. Use a liquidation or another insolvency procedure with a licensed practitioner so creditors' rights are protected."
+        }
       ]
     },
     {
@@ -2384,7 +2412,7 @@
       "metaTitle": "UK VAT Registration Threshold 2026: £90K Rule & Deadlines",
       "metaDescription": "UK VAT registration threshold is £90,000 in 2026. Learn when you must register, how the rolling 12-month test works, and what happens if you miss the deadline.",
       "excerpt": "The UK VAT registration threshold is £90,000 in 2026. Learn how the rolling 12-month test, 20% standard rate, deadlines, and HMRC rules apply to UK Ltd companies.",
-      "updatedDate": "2026-08-25",
+      "updatedDate": "2026-12-14",
       "image": "/images/blog_wise_vs_ukbanks_guide.png",
       "imageAlt": "UK VAT Registration Threshold 2026: £90K Rule & Deadlines",
       "readTime": 14,
@@ -2408,9 +2436,10 @@
         },
         {
           "question": "Can non-residents register for UK VAT?",
-          "answer": "Yes, non-residents can register for UK VAT if their taxable turnover in the UK exceeds £90,000. You must appoint a representative in the UK."
+          "answer": "Yes, non-residents can register for UK VAT if their UK taxable turnover exceeds £90,000 in any 12-month period. You may need to appoint a UK representative, depending on your circumstances."
         }
-      ]
+      ],
+      "publishedDate": "2026-03-15"
     },
     {
       "id": 110,
@@ -2567,7 +2596,7 @@
         "comparison"
       ],
       "publishedDate": "2026-09-30",
-      "updatedDate": "2026-11-10",
+      "updatedDate": "2026-12-14",
       "focusKeyword": "best business bank accounts uk",
       "secondaryKeywords": [
         "best uk business bank accounts non-residents",
@@ -2580,7 +2609,37 @@
       "readTime": 14,
       "image": "/images/blog_wise_vs_ukbanks_guide.png",
       "imageAlt": "Best UK business bank accounts for non-residents 2026 — Wise vs Revolut vs Tide vs Airwallex vs Payoneer vs Mercury",
-      "featured": true
+      "featured": true,
+      "faq": [
+        {
+          "question": "Can a non-resident open a UK business bank account?",
+          "answer": "Yes, but it depends on the provider. Wise Business and Revolut Business allow remote onboarding from 170-200+ countries with biometric identity verification. Traditional UK banks and Tide usually require a UK-resident director or UK residency."
+        },
+        {
+          "question": "What is the easiest UK business bank account for non-residents?",
+          "answer": "Wise Business is generally the easiest: it opens online from 170+ countries with biometric ID verification and typically approves in 1-3 days. Revolut Business is a close second."
+        },
+        {
+          "question": "Do I need a UK address to open a UK business bank account?",
+          "answer": "For Wise and Revolut, no: you can use your home country address for identity verification and the UK LTD's registered office address for the business. Traditional banks and Tide usually require a UK address and often UK residency."
+        },
+        {
+          "question": "Is my money safe in Wise or Revolut?",
+          "answer": "Wise and Revolut are fintechs, not traditional banks. Funds are held in safeguarded accounts rather than FSCS-protected accounts. They are not covered by the UK Financial Services Compensation Scheme (£85,000), though safeguarded funds should be protected if the company fails."
+        },
+        {
+          "question": "Can I get a UK business bank account for forex trading?",
+          "answer": "Forex trading is considered high-risk by many banks and fintechs. Some platforms restrict or avoid forex-related businesses. Check the provider's eligibility rules and read the high-risk industry guide before applying."
+        },
+        {
+          "question": "What documents do I need to open a UK business bank account as a non-resident?",
+          "answer": "Typically proof of identity (passport), proof of address (utility bill or bank statement from your home country), company formation documents (Certificate of Incorporation, Articles of Association), and sometimes proof of business activity (website, contracts, invoices)."
+        },
+        {
+          "question": "Can I open both Wise and Revolut for the same UK LTD?",
+          "answer": "Yes. Many non-resident founders open both for redundancy, flexibility, and different strengths. There is no general restriction on multiple business accounts for the same company."
+        }
+      ]
     },
     {
       "id": 118,
@@ -2824,7 +2883,7 @@
         "guide"
       ],
       "publishedDate": "2026-09-20",
-      "updatedDate": "2026-10-20",
+      "updatedDate": "2026-12-14",
       "focusKeyword": "form UK Ltd company from Pakistan for e-commerce",
       "secondaryKeywords": [
         "register UK company from Pakistan",
@@ -2860,6 +2919,10 @@
         {
           "question": "How long does UK Ltd formation take from Pakistan?",
           "answer": "Same-day service is available. With a formation agent, you receive your incorporation certificate within 24 hours."
+        },
+        {
+          "question": "Can I open a UK business bank account as a non-resident?",
+          "answer": "Yes, depending on the provider. Wise and Revolut Business generally accept non-resident directors; traditional UK banks often require a UK-resident director. Check eligibility before opening."
         }
       ]
     },

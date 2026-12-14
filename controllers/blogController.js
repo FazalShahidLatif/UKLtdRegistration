@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const marked = require('marked');
 const { getPublishedArticles, getPublishedArticleBySlug } = require('../utils/blog-data');
+const { displayDate } = require('../utils/view-helpers');
 
 // Use a simple JSON database for articles
 const articlesPath = path.join(__dirname, '../content/blog/blog-articles.json');
@@ -124,7 +125,7 @@ exports.show = (req, res) => {
             content: content,
             relatedArticles: relatedArticles,
             pillar: pillar,
-            displayDate: (date) => new Date(date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }),
+            displayDate,
             faq: article.faq || []
         });
     } catch (error) {
