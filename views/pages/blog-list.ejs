@@ -23,7 +23,33 @@
                 </p>
             </div>
         </div>
-        
+
+        <!-- Browse Hubs -->
+        <section class="max-w-6xl mx-auto mb-16">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-black text-gray-900 tracking-tight">Browse by Hub</h2>
+                <p class="text-gray-600 mt-2">Choose the collection that matches your market and goal.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <a href="/blog/export-hub" class="group p-6 rounded-2xl border border-gray-100 bg-white hover:border-brand-blue/30 hover:shadow-md transition">
+                    <h3 class="font-black text-gray-900 group-hover:text-brand-blue mb-1">Export Hub</h3>
+                    <p class="text-sm text-gray-600">Industry playbooks for exporters in textiles, leather, food, machinery, and tenders.</p>
+                </a>
+                <a href="/blog/southeast-asia-founders" class="group p-6 rounded-2xl border border-gray-100 bg-white hover:border-brand-blue/30 hover:shadow-md transition">
+                    <h3 class="font-black text-gray-900 group-hover:text-brand-blue mb-1">Southeast Asia Founders</h3>
+                    <p class="text-sm text-gray-600">Guides for founders in Singapore, Malaysia, Vietnam, Indonesia, and beyond.</p>
+                </a>
+                <a href="/blog/regional-guides" class="group p-6 rounded-2xl border border-gray-100 bg-white hover:border-brand-blue/30 hover:shadow-md transition">
+                    <h3 class="font-black text-gray-900 group-hover:text-brand-blue mb-1">Regional Expansion</h3>
+                    <p class="text-sm text-gray-600">Step-by-step guides for the USA, Pakistan, India, Ireland, and the UAE.</p>
+                </a>
+                <a href="/blog" class="group p-6 rounded-2xl border border-gray-100 bg-white hover:border-brand-blue/30 hover:shadow-md transition">
+                    <h3 class="font-black text-gray-900 group-hover:text-brand-blue mb-1">All Guides</h3>
+                    <p class="text-sm text-gray-600">The full library of UK company formation, compliance, and banking guides.</p>
+                </a>
+            </div>
+        </section>
+
         <% if (articles && articles.length > 0) { %>
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 xl:gap-12">
                 <% articles.forEach((article, index) => { %>
