@@ -203,8 +203,8 @@ router.get('/strategic-research-hub', (req, res) => {
 // LTD Company Formation Page (Core Conversion Page)
 router.get('/register-a-limited-company-uk', (req, res) => {
     res.render('pages/ltd-formation', {
-        title: 'Register a UK Limited Company or Business — Same-Day (2026)',
-        metaDescription: 'Register a UK limited company or business online today. Same-day Companies House filing from £119.99 — how to register a business in the UK step by step, with ACSP-verified agents, a free London registered office, and full 2026 cost, tax and compliance guidance.',
+        title: 'Company Registration UK 2026 — Same-Day Ltd Formation',
+        metaDescription: 'Company registration in the UK: register a limited company online same-day from £119.99. ACSP-verified agents, free London office, 2026 costs.',
         metaKeywords: 'register UK limited company same day, how to register a business in the UK, how do you register a business, UK company registration online 2026, corporate formation UK, form limited company £119.99, Companies House same day filing, UK LTD formation cost 2026, non-resident UK company registration'
     });
 });
