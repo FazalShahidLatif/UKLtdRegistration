@@ -1,11 +1,11 @@
 ---
 title: "Set Up a Limited Company Online — Step-by-Step Guide (2026)"
-metaTitle: "Set Up a Limited Company Online 2026 | UK Ltd Registration Guide"
-metaDescription: "Set up a limited company online in 2026 — UK Ltd formation guide. Step-by-step: name check, constitution, registered office, bank account, company tax, compliance, and costs. From £119.99."
+metaTitle: "Set Up a Limited Company Online 2026 | Same-Day from £119.99"
+metaDescription: "Set up a limited company online in 2026: step-by-step guide to name checks, documents, Companies House filing, registered office and costs. From £119.99."
 slug: set-up-limited-company-online
 author: UK LTD Registration
 publishedDate: 2026-10-20
-updatedDate: 2026-10-20
+updatedDate: 2026-12-14
 category: Company Formation
 tags: [limited company, online, UK Ltd, formation, guide, step-by-step]
 focusKeyword: set up a limited company online
@@ -116,6 +116,8 @@ You can file online:
 | Speed | 3-24 hours | 24-hour service |
 | Cost | £100 + registered office | £119.99 all-inclusive |
 
+With the all-inclusive option, the agent handles the Companies House submission, your registered office and the follow-up questions. See what's included in the [same-day UK Ltd formation service](https://ukltdregistration.com/register-a-limited-company-uk).
+
 ---
 
 ## Set Up a Limited Company: What You Need
@@ -154,6 +156,10 @@ Once your UK Ltd company is formed, you must:
 | Registered office (London) | £49.99/yr |
 | Bank account setup | Free (with partner) |
 | Tax registration | Free (self-service) |
+
+Compare the DIY route with our all-inclusive same-day formation service — what you pay and what happens after filing.
+
+[All-inclusive same-day formation service](https://ukltdregistration.com/register-a-limited-company-uk)
 
 ---
 
